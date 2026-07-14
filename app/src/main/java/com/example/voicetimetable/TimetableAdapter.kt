@@ -12,7 +12,7 @@ class TimetableAdapter(private var list: List<TimetableEntity>) :
 
     class ViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val tvTaskName: TextView = view.findViewById(R.id.tvTaskName)
-        val tvDateTime: TextView = view.findViewById(R.id.tvDateTime)
+        val tvDateTime: TextView = view.findViewById(R.id.tvDayTime)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
