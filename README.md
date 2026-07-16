@@ -5,41 +5,64 @@
 [![Room Database](https://img.shields.io/badge/Room%20DB-SQLite-3182CE?style=for-the-badge)](https://developer.android.com/training/data-storage/room)
 [![Gradle Kotlin DSL](https://img.shields.io/badge/Gradle-Kotlin%20DSL-02303A?style=for-the-badge&logo=gradle&logoColor=white)](https://gradle.org/)
 
-**Voice Timetable Pro** is an intuitive, voice-enabled daily scheduler and reminder application designed for Android. By pairing responsive SQLite storage with advanced Text-to-Speech (TTS) engines and background alarms, this application dynamically announces tasks, classes, and shifts automatically at scheduled times.
+# 🎙️ Voice Timetable & 💰 Daily Finance Assistant
+
+An advanced, multi-functional Android application built with **Kotlin** and **SQLite** designed to assist users in managing their daily schedules using voice recognition, alongside a smart monthly income and expense tracker with drill-down dashboard capabilities.
 
 ---
 
-## ✨ Key Features
+## ✨ Features
 
-*   **🗣️ Text-To-Speech Announcements:** Integrates local voice output services so the device verbally announces your timetables and reminders when scheduled alarms trigger.
-*   **🗄️ SQLite Storage with Room DB:** Utilizes native Room Database abstractions with strongly-typed DAOs (`TimetableDao.kt`) and entity objects (`TimetableEntity.kt`) for lightweight, offline data management.
-*   **⏰ Background Alarm Execution:** Utilizes specialized `BroadcastReceiver` subsystems (`AlarmReceiver.kt`) and the Android `AlarmManager` to ensure alerts fire reliably, even while the device is asleep or the app is closed.
-*   **🎨 Clean UI/UX Design:** Implements dynamic theme resources, gradient card styling, and an interactive `RecyclerView` (`TimetableAdapter.kt`) for fluidly listing scheduled tasks.
+### 📅 Smart Timetable
+* **Voice Integration:** Add tasks, classes, or daily schedules easily using voice commands.
+* **Structured View:** Organize your weekly schedules with automatic calculations for hours and minutes.
+* **Local Storage:** Fast and secure data management using SQLite Database (`SQLiteOpenHelper`).
+
+### 💰 Daily Finance Assistant
+* **Dual Tracking:** Easily record both **Income (+)** and **Expenses (-)**.
+* **Month-wise Grouping:** Your transactions are automatically grouped by months (e.g., *July 2026*) so that the main screen remains clean and clutter-free.
+* **Drill-down Dashboard:** Click on any month card to view:
+    * *Net Balance* (Changes color dynamically: Green for positive, Red for negative).
+    * *Total Monthly Income* & *Total Monthly Expense*.
+    * *Detailed transaction list* with precise dates.
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
-*   **Language:** Kotlin
-*   **Build Engine:** Gradle Kotlin DSL (`build.gradle.kts` configuration)
-*   **Frameworks:** Jetpack Android Architecture Components (Room Database, Lifecycle ViewModels)
-*   **API Target:** API Level 34+
+* **Language:** Kotlin
+* **Database:** SQLite (`SQLiteOpenHelper` with SQLite database version migrations)
+* **UI Components:** XML, Material Design, RecyclerView (Nested & Dynamic), CardView, RadioGroup
+* **Architecture:** Clean and structured Model-View-Adapter (MVA) design pattern
 
 ---
 
-## ⚙️ Getting Started & Installation
+## 📸 Screenshots & UI Flow
 
-To run this application on your emulator or physical Android device, follow these steps:
+> **Home Screen (Timetable & Navigation)**
+> * Voice input button to trigger scheduling commands.
+> * Quick-access button to the Daily Finance Assistant.
 
-### Prerequisites
+> **Finance Main Screen (Month-wise Summary)**
+> * Input form for transactions with Income/Expense toggle.
+> * Clean list of monthly summaries showing aggregated values.
 
-*   [Android Studio (Ladybug / Koala or newer)](https://developer.android.com/studio)
-*   [JDK 17](https://www.oracle.com/java/technologies/downloads/)
-*   An Android device or emulator running API Level 33 or higher.
+> **Month Detail Screen (Drill-down)**
+> * Detailed list of transactions for the selected month with corresponding color-coded indicators.
 
-### Setup Instructions
+---
 
-#### 1. Clone the Repository
-```bash
-git clone [https://github.com/your-username/Voice-Timetable-Pro.git](https://github.com/your-username/Voice-Timetable-Pro.git)
-cd Voice-Timetable-Pro-main
+## 🚀 How to Run the Project
+
+1.  Clone this repository:
+    ```bash
+    git clone [https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git)
+    ```
+2.  Open the project in **Android Studio** (Koala/Ladybug or newer).
+3.  Let Gradle sync finish.
+4.  Run on an Android Virtual Device (AVD) or a physical Android phone (API 21+).
+
+---
+
+## 📄 License
+This project is licensed under the MIT License - see the LICENSE file for details.
